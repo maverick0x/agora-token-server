@@ -2,7 +2,7 @@
 
 ## Description
 
-Basic implementation of [Agora](https://github.com/nestjs/nest) Token Server.
+Basic implementation of [Agora](https://www.agora.io) Token Server.
 
 ## Project setup
 
