@@ -19,7 +19,7 @@ Prepare a .env file in project root then fill it with the text below
 PORT=5000
 AGORA_APP_ID=xxxxxxxxxxxxxxxxxxxxxxxxx
 AGORA_APP_CERTIFICATE=xxxxxxxxxxxxxxxxxxxx
-TOKEN_EXPIRATION_SECONDS=3600 # 1 Hour
+TOKEN_EXPIRATION_SECONDS=3600 // 1 Hour
 ```
 Copy your agora App ID and agora App Certificate from Agora Console and fill them above
 
